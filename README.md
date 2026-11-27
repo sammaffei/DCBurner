@@ -1,6 +1,6 @@
 # DC Burner
 
-[![Build](https://github.com/YOUR-NAME/DCBurner/actions/workflows/build.yml/badge.svg)](https://github.com/YOUR-NAME/DCBurner/actions/workflows/build.yml)
+[![Build](https://github.com/sammaffei/DCBurner/actions/workflows/build.yml/badge.svg)](https://github.com/sammaffei/DCBurner/actions/workflows/build.yml)
 
 <img src="DCBurner/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" width="128" align="right" alt="DC Burner icon">
 
@@ -21,7 +21,7 @@ It handles homebrew and commercial-game CDIs, in both Audio/Data and Data/Data l
 
 ## Download
 
-Get the latest build from the [Releases](https://github.com/YOUR-NAME/DCBurner/releases) page, unzip it, and move **DC Burner** to your Applications folder.
+Get the latest build from the [Releases](https://github.com/sammaffei/DCBurner/releases) page, unzip it, and move **DC Burner** to your Applications folder.
 
 The app isn't signed with an Apple Developer ID, so macOS blocks it the first time you open it. To allow it:
 
