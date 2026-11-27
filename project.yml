@@ -1,0 +1,31 @@
+# XcodeGen spec — run `xcodegen` in this folder to create DCBurner.xcodeproj
+name: DCBurner
+options:
+  bundleIdPrefix: local.dcburner
+  deploymentTarget:
+    macOS: "13.0"
+targets:
+  DCBurner:
+    type: application
+    platform: macOS
+    scheme: {}                    # shared scheme, so `xcodebuild -scheme DCBurner` works (also on GitHub Actions)
+    sources:
+      - path: DCBurner
+    settings:
+      base:
+        PRODUCT_NAME: DC Burner
+        PRODUCT_BUNDLE_IDENTIFIER: local.dcburner.app
+        SWIFT_VERSION: "5.0"
+        SWIFT_OBJC_BRIDGING_HEADER: DCBurner/DCBurner-Bridging-Header.h
+        CODE_SIGN_ENTITLEMENTS: DCBurner/DCBurner.entitlements
+        CODE_SIGN_IDENTITY: "-"   # ad-hoc ("Sign to Run Locally"); no Apple Developer account needed
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: NO
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: DC Burner
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+    dependencies:
+      - sdk: DiscRecording.framework
